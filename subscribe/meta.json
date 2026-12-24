@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24 12:44:09 (UTC+8)",
+  "generated_at": "2026-12-24 21:09:46 (UTC+8)",
   "total_uris_from_wiki": 0,
   "total_clash_proxies": 26,
   "sources": [
@@ -14,7 +14,7 @@
       "type": "wiki",
       "source": "ss免费账号",
       "url": "https://raw.githubusercontent.com/wiki/Alvin9999-newpac/fanqiang/ss%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7.md",
-      "error": "HTTP Error 404: Not Found",
+      "error": "HTTP Error 429: Too Many Requests",
       "status": "fail"
     },
     {
