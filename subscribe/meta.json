@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27 20:35:59 (UTC+8)",
+  "generated_at": "2026-12-28 05:51:16 (UTC+8)",
   "total_uris_from_wiki": 0,
   "total_clash_proxies": 26,
   "sources": [
@@ -7,7 +7,7 @@
       "type": "wiki",
       "source": "v2ray免费账号",
       "url": "https://raw.githubusercontent.com/wiki/Alvin9999-newpac/fanqiang/v2ray%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7.md",
-      "error": "HTTP Error 503: Backend.max_conn reached",
+      "error": "HTTP Error 404: Not Found",
       "status": "fail"
     },
     {
@@ -21,7 +21,7 @@
       "type": "wiki",
       "source": "Goflyway免费账号",
       "url": "https://raw.githubusercontent.com/wiki/Alvin9999-newpac/fanqiang/Goflyway%E5%85%8D%E8%B4%B9%E8%B4%A6%E5%8F%B7.md",
-      "error": "HTTP Error 503: Backend.max_conn reached",
+      "error": "HTTP Error 404: Not Found",
       "status": "fail"
     },
     {
